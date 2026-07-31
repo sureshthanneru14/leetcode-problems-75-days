@@ -11,4 +11,8 @@ This repository contains my solutions to selected LeetCode problems. The goal is
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sureshthanneru14/leetcode-problems-75-days/tree/master/0001-two-sum) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/sureshthanneru14/leetcode-problems-75-days/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
